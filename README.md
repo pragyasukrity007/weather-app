@@ -1,12 +1,10 @@
 # 🌤️ Modern Weather App
 
-This project is based on the tutorial *“Build a Modern Weather App with React, Tailwind CSS, and …”*  
-It is built to integrate nicely with my portfolio style (theme toggle, clean cards, responsive layout).
+This project is based on the tutorial *“Build a Modern Weather App with React and Tailwind CSS”*  
 
 ## 🔍 Features
 - Search for cities with autocomplete / suggestions  
 - Display current weather (temperature, condition, humidity, etc.)  
-- Theme toggle (light/dark)  
 - Responsive design for mobile/tablet/desktop  
 - Loading and error states  
 
@@ -14,8 +12,7 @@ It is built to integrate nicely with my portfolio style (theme toggle, clean car
 - React.js  
 - Tailwind CSS  
 - React Icons  
-- OpenWeather API (or similar)  
-- Deployed with Netlify / Vercel  
+- OpenWeather API ([https://home.openweathermap.org/](https://home.openweathermap.org/))
 
 ## 🚀 How to Run Locally
 1. Clone this repo  
